@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'nd-pvp-revive'
+author 'openlewa'
 description 'Hospital respawn and in-place revive without waiting for ambulance'
 version '1.0.0'
 
